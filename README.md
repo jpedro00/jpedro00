@@ -9,6 +9,7 @@
 
 <p align="center">
   <b>Full-stack developer at <a href="https://tironitech.com/">TironiTech</a></b>, Brazil<br>
+  <a href="#nexoria"><b>NEXORIA</b></a> &nbsp;·&nbsp;
   <a href="https://portfolio-eosin-three-55.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-ferreira-matos-37ba8b348/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="./resume.json">resume.json</a> &nbsp;·&nbsp;
@@ -16,6 +17,141 @@
 </p>
 
 Nothing is swapped in that animation. The points stay the same and only your side of them changes. Software is like that too: a button on one side, a transaction on the other. I work on both, and on the bugs that live in between.
+
+## NEXORIA
+
+<img src="./assets-live/nexoria.svg" width="100%" alt="NEXORIA, a game by TironiTech. In a pixel-art valley, villagers drink at the river, raise a cabin, flee a wolf at night, build a town and launch a rocket to a base on the Moon.">
+
+**The biggest thing here: a valley where people live their own lives.** Its people get thirsty, make plans, hold grudges, fall in love and remember the wolf. You can talk to them, but you can't order them around. Leave the server running and the world goes on without you. Your own character can die while you're away.
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>473</h3>things to build</td>
+<td align="center" width="25%"><h3>204,800</h3>map tiles</td>
+<td align="center" width="25%"><h3>96</h3>people in one valley</td>
+<td align="center" width="25%"><h3>125</h3>Rust tests</td>
+</tr>
+</table>
+
+<img src="./assets-live/nexoria-clip.webp" width="100%" alt="Trailer footage: a hooded traveler at night, villagers by the river, a conversation with Bia about where to find water, a cabin going up, the wolf attack, and the title at sunset.">
+
+### Nobody tells them what to do
+
+Nine wants compete inside every villager. Personality, skills, fear, hunger and memory push each one up or down, and the strongest wins. It runs without any external model. An LLM can suggest a priority, but the engine still checks every action.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/mind-light.svg">
+  <img src="./assets-live/mind-dark.svg" width="100%" alt="Three villagers decide in turn. Nine bars compete until one wins: the curious one explores, the ambitious one builds, the sociable one goes to meet someone.">
+</picture>
+
+<sub>The nine wants and the reasons come from the game's code. The bar lengths are an example.</sub>
+
+### Three pieces of its soundtrack
+
+I direct the music. These are the real recordings, drawn as sound.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/score-light.svg">
+  <img src="./assets-live/score-dark.svg" width="100%" alt="Waveforms of three tracks: Um novo começo, Onde os morcegos cantam and Moinhos de vento.">
+</picture>
+
+<details>
+<summary><b>How it's built</b></summary>
+<br>
+
+- **The server owns the truth.** A Rust process simulates the valley, checks every action and saves it to SQLite. If a write fails, the world pauses instead of losing history.
+- **The client only draws and asks.** Godot talks to the server over WebSocket, on desktop and in the browser.
+- **People know what they've seen.** Ask Bia for water and she names the map cells where she saw the river. She can't tell you about places she's never been.
+- **Progress is a chain, not a menu.** Two ores and one firewood make one metal. Follow the chain far enough and it ends in a base on the Moon.
+
+</details>
+
+### Your turn: one day in the valley
+
+You wake up by the river. Your thirst is at 59% and someone is chopping wood nearby.
+
+<details>
+<summary><b>Drink first</b></summary>
+<br>
+
+The water is cold. Bia is on the bank and says she saw tracks to the north. It'll be dark soon.
+
+<details>
+<summary>Ask Bia about the tracks</summary>
+<br>
+
+"Wolf," she says. "It came last night too." She's afraid, but she trusts you a little more now.
+
+<details>
+<summary>Light a fire together</summary>
+<br>
+
+Three stones, two firewood, one splinter. The wolf circles until dawn and leaves. In the morning Bia tells everyone what you did.
+
+**You lived, and the valley remembers.** 🔥
+
+</details>
+<details>
+<summary>Go looking for the wolf</summary>
+<br>
+
+You find it. You didn't bring a spear.
+
+**You died brave.** Your story stays in Bia's memory. Scroll up and wake again.
+
+</details>
+</details>
+<details>
+<summary>Follow the tracks alone</summary>
+<br>
+
+They lead to a cave. Inside there's ore, enough for your first metal. Outside, something growls.
+
+<details>
+<summary>Stay and mine until morning</summary>
+<br>
+
+You walk out at sunrise with two ores in your bag. That's how every rocket starts.
+
+**You found the first step to the Moon.** 🚀
+
+</details>
+<details>
+<summary>Run for the village</summary>
+<br>
+
+You're fast, and tired, and the river is in the way. Raul hears you shout and comes with an axe.
+
+**You made it, and now you owe Raul.** 🪓
+
+</details>
+</details>
+</details>
+<details>
+<summary><b>Help with the wood</b></summary>
+<br>
+
+It's Raul. He's raising a cabin and he's two logs short. Your throat is dry.
+
+<details>
+<summary>Finish the cabin</summary>
+<br>
+
+The roof goes up as the rain starts. Raul hands you water without being asked.
+
+**You have a home and a friend.** 🏡
+
+</details>
+<details>
+<summary>Ask to be paid</summary>
+<br>
+
+He thinks about it. "I don't trust promises," he says, and offers one plank. You take it.
+
+**You own one plank.** Someone in the valley will want it tomorrow. 🪵
+
+</details>
+</details>
 
 ## Pick your side
 
@@ -96,6 +232,16 @@ This is what a crypto wallet can ask you to sign, and what it really means.
 </tr>
 </table>
 
+### Also on the bench
+
+<a href="https://agrogestor-front.vercel.app"><img src="./assets-live/shot-agrogestor.webp" width="100%" alt="AgroGestor home page: Seu campo. Seus negócios. Novas possibilidades."></a>
+
+**[AgroGestor](https://agrogestor-front.vercel.app)** is a prototype for running a farm and trading what it produces, on web and mobile from one Expo codebase. Sign-in is real, the business data is still demo. [Code](https://github.com/jpedro00/AgrogestorFRONT)
+
+**[PromptMaster](https://github.com/jpedro00/promptmaster)** is a prompt library with a scroll-driven 3D landing page, built with Next.js.
+
+**[DNA Analyzer](https://github.com/jpedro00/TRABALHO_ALECAO_ADS2)** registers, sorts and compares DNA sequences in plain C. A team project at FATEC.
+
 ## How I fix things
 
 Most of my work happens inside systems that already exist, so the smallest correct change wins.
@@ -122,6 +268,15 @@ Most of my work happens inside systems that already exist, so the smallest corre
 <!-- year:start -->
 Each dot is one contribution. From the front, the day it happened. From the side, how much that week took. **1,472** in the last year over **181** active days; the tallest week, starting June 21, holds **141**.
 <!-- year:end -->
+
+## When the work happens
+
+One dot per commit, 206 of them, from 11 of my public repositories. Mornings win: 10 and 11 o'clock hold a third of everything.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/clock-light.svg">
+  <img src="./assets-live/clock-dark.svg" width="100%" alt="A 24-hour dial with one dot per commit. The longest spokes are at 10 and 11 in the morning.">
+</picture>
 
 ## Take a number
 
