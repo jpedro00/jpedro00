@@ -11,7 +11,8 @@
   <b>Full-stack developer at <a href="https://tironitech.com/">TironiTech</a></b>, Brazil<br>
   <a href="https://portfolio-eosin-three-55.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-ferreira-matos-37ba8b348/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="./resume.json">resume.json</a>
+  <a href="./resume.json">resume.json</a> &nbsp;·&nbsp;
+  <a href="#take-a-number"><b>Put your avatar on this page</b></a>
 </p>
 
 Nothing is swapped in that animation. The points stay the same and only your side of them changes. Software is like that too: a button on one side, a transaction on the other. I work on both, and on the bugs that live in between.
@@ -58,17 +59,58 @@ curl -s https://raw.githubusercontent.com/jpedro00/jpedro00/main/resume.json
 
 ## Selected work
 
-**Clube da Rifa** &nbsp; [`frontend`](https://github.com/jpedro00/siteRIFAfront) [`backend`](https://github.com/jpedro00/siteRIFAback)<br>
-Community raffle platform: three React apps, an Express API, a background worker and PostgreSQL.
+### Clube da Rifa
 
-**SignGuard** &nbsp; [`site`](https://github.com/jpedro00/SignGuard-SITE)<br>
-Reads a crypto wallet request before you sign it and explains what you are actually authorizing. This repository is its website.
+A raffle platform for communities, taken apart. Watch a purchase leave a screen, reach the database and come back through the worker.
 
-**TironiTech** &nbsp; [`site`](https://github.com/jpedro00/tironitech) [`live`](https://tironitech.com/)<br>
-The company website, in three languages, with Three.js scenes and conversion tracking.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/platform-light.svg">
+  <img src="./assets-live/platform-dark.svg" width="100%" alt="The platform as separated layers: three React apps, a contract layer checked by SHA-256, the API and worker, and PostgreSQL. A purchase travels through them.">
+</picture>
 
-**Portfolio** &nbsp; [`code`](https://github.com/jpedro00/PORTFOLIO_) [`live`](https://portfolio-eosin-three-55.vercel.app/)<br>
-One animation loop drives color, light and type weight across the whole site. More case studies live there.
+[Frontend code](https://github.com/jpedro00/siteRIFAfront) &nbsp;·&nbsp; [Backend code](https://github.com/jpedro00/siteRIFAback)
+
+### SignGuard
+
+This is what a crypto wallet can ask you to sign, and what it really means.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/decode-light.svg">
+  <img src="./assets-live/decode-dark.svg" width="100%" alt="Raw hexadecimal is scanned and becomes plain language: approve spending, an unknown spender, unlimited amount, high risk.">
+</picture>
+
+<a href="https://sign-guard-site.vercel.app"><img src="./assets-live/shot-signguard.webp" width="100%" alt="SignGuard website: Understand every wallet action before you sign."></a>
+
+[Open the site](https://sign-guard-site.vercel.app) &nbsp;·&nbsp; [Site code](https://github.com/jpedro00/SignGuard-SITE)
+
+### Live on the web
+
+<table>
+<tr>
+<td width="50%"><a href="https://tironitech.com/"><img src="./assets-live/shot-tironitech.webp" width="100%" alt="TironiTech website home page"></a></td>
+<td width="50%"><a href="https://portfolio-eosin-three-55.vercel.app/"><img src="./assets-live/shot-portfolio.webp" width="100%" alt="João Pedro's portfolio website"></a></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://tironitech.com/">TironiTech</a></b><br>The company website, in three languages, with Three.js and conversion tracking. <a href="https://github.com/jpedro00/tironitech">Code</a></td>
+<td valign="top"><b><a href="https://portfolio-eosin-three-55.vercel.app/">Portfolio</a></b><br>One animation loop drives color, light and type weight. More case studies live there. <a href="https://github.com/jpedro00/PORTFOLIO_">Code</a></td>
+</tr>
+</table>
+
+## How I fix things
+
+Most of my work happens inside systems that already exist, so the smallest correct change wins.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/debug-light.svg">
+  <img src="./assets-live/debug-dark.svg" width="100%" alt="A scan crosses a field of dots, finds the broken one, fixes only that dot, then verifies all the others.">
+</picture>
+
+## What I build with
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets-live/orbit-light.svg">
+  <img src="./assets-live/orbit-dark.svg" width="100%" alt="A dotted globe turns with sixteen tools in orbit, front end in orange and back end in blue: React, TypeScript, Next.js, CSS, Three.js, GSAP, Vite, Vercel, PostgreSQL, Node.js, Express, Supabase, REST APIs, Webhooks, Neon and Render.">
+</picture>
 
 ## The last year, from two sides
 
@@ -81,4 +123,20 @@ One animation loop drives color, light and type weight across the whole site. Mo
 Each dot is one contribution. From the front, the day it happened. From the side, how much that week took. **1,472** in the last year over **181** active days; the tallest week, starting June 21, holds **141**.
 <!-- year:end -->
 
-<sub>No GIFs and no JavaScript: 3D projection baked into plain SVG paths, redrawn weekly from public data. <a href="./engine/build.py">Read the engine</a>.</sub>
+## Take a number
+
+This part is a real system, and you can use it. Pick a free number and press **Create** on the page that opens. A workflow settles who got there first, puts your avatar here and answers you.
+
+<!-- wall:start -->
+<table>
+<tr><td align="center" width="84"><a href="https://github.com/jpedro00"><img src="https://github.com/jpedro00.png?size=72" width="36" height="36" alt="00, taken by jpedro00"></a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+01&body=Press+Create+to+take+this+number.">01</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+02&body=Press+Create+to+take+this+number.">02</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+03&body=Press+Create+to+take+this+number.">03</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+04&body=Press+Create+to+take+this+number.">04</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+05&body=Press+Create+to+take+this+number.">05</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+06&body=Press+Create+to+take+this+number.">06</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+07&body=Press+Create+to+take+this+number.">07</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+08&body=Press+Create+to+take+this+number.">08</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+09&body=Press+Create+to+take+this+number.">09</a></td></tr>
+<tr><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+10&body=Press+Create+to+take+this+number.">10</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+11&body=Press+Create+to+take+this+number.">11</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+12&body=Press+Create+to+take+this+number.">12</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+13&body=Press+Create+to+take+this+number.">13</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+14&body=Press+Create+to+take+this+number.">14</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+15&body=Press+Create+to+take+this+number.">15</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+16&body=Press+Create+to+take+this+number.">16</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+17&body=Press+Create+to+take+this+number.">17</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+18&body=Press+Create+to+take+this+number.">18</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+19&body=Press+Create+to+take+this+number.">19</a></td></tr>
+<tr><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+20&body=Press+Create+to+take+this+number.">20</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+21&body=Press+Create+to+take+this+number.">21</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+22&body=Press+Create+to+take+this+number.">22</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+23&body=Press+Create+to+take+this+number.">23</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+24&body=Press+Create+to+take+this+number.">24</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+25&body=Press+Create+to+take+this+number.">25</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+26&body=Press+Create+to+take+this+number.">26</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+27&body=Press+Create+to+take+this+number.">27</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+28&body=Press+Create+to+take+this+number.">28</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+29&body=Press+Create+to+take+this+number.">29</a></td></tr>
+<tr><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+30&body=Press+Create+to+take+this+number.">30</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+31&body=Press+Create+to+take+this+number.">31</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+32&body=Press+Create+to+take+this+number.">32</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+33&body=Press+Create+to+take+this+number.">33</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+34&body=Press+Create+to+take+this+number.">34</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+35&body=Press+Create+to+take+this+number.">35</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+36&body=Press+Create+to+take+this+number.">36</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+37&body=Press+Create+to+take+this+number.">37</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+38&body=Press+Create+to+take+this+number.">38</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+39&body=Press+Create+to+take+this+number.">39</a></td></tr>
+<tr><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+40&body=Press+Create+to+take+this+number.">40</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+41&body=Press+Create+to+take+this+number.">41</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+42&body=Press+Create+to+take+this+number.">42</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+43&body=Press+Create+to+take+this+number.">43</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+44&body=Press+Create+to+take+this+number.">44</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+45&body=Press+Create+to+take+this+number.">45</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+46&body=Press+Create+to+take+this+number.">46</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+47&body=Press+Create+to+take+this+number.">47</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+48&body=Press+Create+to+take+this+number.">48</a></td><td align="center" width="84"><a href="https://github.com/jpedro00/jpedro00/issues/new?title=claim+49&body=Press+Create+to+take+this+number.">49</a></td></tr>
+</table>
+
+**49** of 50 still free.
+<!-- wall:end -->
+
+<sub>No GIFs and no JavaScript: 3D projection drawn as plain SVG. The year redraws itself every week. <a href="./engine">Read the engine</a>.</sub>
