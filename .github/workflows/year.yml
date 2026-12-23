@@ -1,0 +1,26 @@
+name: Redraw the year
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"  # Mondays; daily would bloat the history with large SVGs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 engine/build.py year
+      - name: Commit if something changed
+        run: |
+          git add assets-live README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): redraw the last year"
+          git push

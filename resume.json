@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "João Pedro Ferreira Matos",
+    "label": "Full-Stack Developer",
+    "url": "https://portfolio-eosin-three-55.vercel.app/",
+    "summary": "Full-stack developer building and maintaining live web products: interfaces, APIs, databases, payments, integrations and deploys.",
+    "location": { "countryCode": "BR" },
+    "profiles": [
+      { "network": "GitHub", "username": "jpedro00", "url": "https://github.com/jpedro00" },
+      { "network": "LinkedIn", "username": "joão-pedro-ferreira-matos-37ba8b348", "url": "https://www.linkedin.com/in/jo%C3%A3o-pedro-ferreira-matos-37ba8b348/" }
+    ]
+  },
+  "work": [
+    {
+      "name": "TironiTech",
+      "position": "Full-Stack Developer",
+      "url": "https://tironitech.com/",
+      "startDate": "2025-12",
+      "summary": "Development and maintenance of the company's live applications, frontend to backend.",
+      "highlights": [
+        "REST APIs, authentication and PostgreSQL",
+        "Payment and e-commerce integrations",
+        "Bug investigation and fixes in production",
+        "Deploys on Vercel and Render",
+        "WhatsApp conversion tracking connected to Google Ads"
+      ]
+    }
+  ],
+  "education": [
+    { "institution": "FATEC Ourinhos", "area": "Systems Analysis and Development" }
+  ],
+  "skills": [
+    { "name": "Frontend", "keywords": ["React", "TypeScript", "JavaScript", "Next.js", "HTML", "CSS"] },
+    { "name": "Backend", "keywords": ["Node.js", "Express", "REST APIs", "Authentication", "Webhooks", "Background workers"] },
+    { "name": "Data", "keywords": ["PostgreSQL", "SQL", "Supabase", "Neon"] },
+    { "name": "Delivery", "keywords": ["Git", "GitHub", "Vercel", "Render", "Vitest"] }
+  ],
+  "projects": [
+    { "name": "Clube da Rifa", "description": "Community raffle platform: three React apps, an Express API, a background worker and PostgreSQL.", "url": "https://github.com/jpedro00/siteRIFAback" },
+    { "name": "SignGuard", "description": "Website for a tool that explains crypto wallet requests before they are signed.", "url": "https://github.com/jpedro00/SignGuard-SITE" },
+    { "name": "TironiTech website", "description": "Company website in three languages.", "url": "https://github.com/jpedro00/tironitech" },
+    { "name": "Portfolio", "description": "Personal site with a single animation loop driving color, light and type.", "url": "https://github.com/jpedro00/PORTFOLIO_" }
+  ]
+}
