@@ -266,7 +266,7 @@ Most of my work happens inside systems that already exist, so the smallest corre
 </picture>
 
 <!-- year:start -->
-Each dot is one contribution. From the front, the day it happened. From the side, how much that week took. **1,472** in the last year over **181** active days; the tallest week, starting June 21, holds **141**.
+Each dot is 2 contributions. From the front, the day it happened. From the side, how much that week took. **1,600** in the last year over **186** active days; the tallest week, starting December 20, holds **210**.
 <!-- year:end -->
 
 ## When the work happens
